@@ -1,0 +1,24 @@
+Welcome to the ECA wiki! The ECA system can be used to analyze a Twitter message stream and to create a visualization of the analysis results in a browser. All of this in real-time, so you would see, for example, a word cloud or tweet frequency graph dynamically changing with incoming tweets. We call this a _Twitter dashboard_, or _TweetBoard_ for short.
+
+The ECA language is an extension to Python. ECA stands for _Event-Condition-Action_; it is a concept derived from rule-based expert systems. The idea is that the incoming message stream generates events (such as a "new_tweet" event per incoming message). Python functions can be decorated with event and condition clauses. The event triggers the associated Python function. Each such function / rule 'fires' if its condition is met. If it fires, it executes the body of the function (the actions). Actions may dynamically update the visualization or produce a new (possibly user-defined) event that may trigger new sets of rules.
+
+*Prerequisites*: Python 3.3. Recent FireFox has been tested. Other browsers (Chrome, Safari Internet Explorer) have not been tested yet. For more details, see https://github.com/utwente-db/eca/wiki/Installation-instructions[Installation instructions].
+
+=== Getting started
+
+. https://github.com/utwente-db/eca/wiki/Installation-instructions[Installation instructions]
+. https://github.com/utwente-db/eca/wiki/Known-problems[Known problems]
+
+=== User Manual
+
+. https://github.com/utwente-db/eca/wiki/User-manual:-The-ECA-Python-extension[The ECA Python extension]
+. https://github.com/utwente-db/eca/wiki/User-manual:-Creating-visualizations[Creating Visualizations]
+
+=== Reference Manual
+
+. https://github.com/utwente-db/eca-rule-engine/wiki/Reference-Manual:-Events[Events]
+. https://github.com/utwente-db/eca-rule-engine/wiki/Reference-Manual:-Tweet-Generator[Tweet Generator]
+. https://github.com/utwente-db/eca-rule-engine/wiki/Reference-Manual:-Support-Functions[Support Functions]
+. https://github.com/utwente-db/eca-rule-engine/wiki/Reference-Manual:-Charts[Charts]
+. https://github.com/utwente-db/eca-rule-engine/wiki/Reference-Manual:-Creating-Your-Own-Charts[Creating Your Own Charts]
+. Architecture
