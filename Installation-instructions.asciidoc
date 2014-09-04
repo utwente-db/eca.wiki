@@ -33,8 +33,9 @@ TODO: specify the URLs of the tweet collections
 
 == Python 3.2
 
-The ECA system needs Python 3.2 or higher.
+The ECA system needs Python 3.2 or higher. Python 3.3+ is advised.
 
-== Recent FireFox, Chrome, Safari, Internet Explorer browser
+== Recent FireFox, Chrome, Safari browser
 
 TODO: Test it with different browsers
+TODO: No Internet Explorer
