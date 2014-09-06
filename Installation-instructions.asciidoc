@@ -2,9 +2,9 @@ Below a few instructions for installing and starting ECA.
 
 = How to download
 
-If you are a GitHub user, just "clone" this git repository in the usual way.
+If you are a GIT user, just "clone" this git repository in the usual way.
 
-If you are not a GitHub user and do not want to become one, you can download the software by clicking on "Download ZIP" on the bottom right of the Home screen. Unpack the ZIP in some location of your own choice.
+If you are not a GIT user and do not want to become one, you can download the software by clicking on "Download ZIP" on the bottom right of the Home screen. Unpack the ZIP in some location of your own choice.
 
 = How to start
 
