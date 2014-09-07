@@ -13,3 +13,5 @@ python neca.py -s test.py
 ----
 
 and then going to http://localhost:8080 with your browser. Your should see a welcoming page called "ECA Dashboard Template" with a moving graph on the bottom right.
+
+You can create your own ECA Dashboard by modifying this one. The user manual explains how to do this. It is divided into two sections. https://github.com/utwente-db/eca/wiki/User-manual:-The-ECA-Python-extension[The ECA Python extension] explains the special ECA constructs you can use in your Python program. https://github.com/utwente-db/eca/wiki/User-manual:-Creating-visualizations[Creating Visualizations] explains how you can create a web-base dashboard.
