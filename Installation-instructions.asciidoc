@@ -14,6 +14,8 @@ Open a console window:
 . Mac: Start the Terminal.app (it's in the Applications/Utilities folder). Go to the folder where you unpacked the ZIP-file with "cd <folder>".
 . Linux: You probably already have a console windows open. Go to the folder where you unpacked the ZIP-file with "cd <folder>".
 
+= Test to ensure that everything works properly
+
 TODO: Instructions on how to start neca.
 
 = Tweet collections
