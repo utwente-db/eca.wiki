@@ -7,6 +7,7 @@ The ECA language is an extension to Python. ECA stands for _Event-Condition-Acti
 === Getting started
 
 . https://github.com/utwente-db/eca/wiki/Installation-instructions[Installation instructions]
+. https://github.com/utwente-db/eca/wiki/Your-first-ECA-Dashboard[Your first ECA Dashboard]
 . https://github.com/utwente-db/eca/wiki/Debugging[Debugging]
 . https://github.com/utwente-db/eca/wiki/Known-problems[Known problems]
 
@@ -17,12 +18,13 @@ The ECA language is an extension to Python. ECA stands for _Event-Condition-Acti
 
 === Reference Manual
 
-. https://github.com/utwente-db/eca-rule-engine/wiki/Reference-Manual:-Events[Events]
-. https://github.com/utwente-db/eca-rule-engine/wiki/Reference-Manual:-Tweet-Generator[Tweet Generator]
-. https://github.com/utwente-db/eca-rule-engine/wiki/Reference-Manual:-Support-Functions[Support Functions]
-. https://github.com/utwente-db/eca-rule-engine/wiki/Reference-Manual:-Blocks[Blocks] (TODO: een per block)
+. https://github.com/utwente-db/eca/wiki/Reference-Manual:-Command-line-options[Command line options]
+. https://github.com/utwente-db/eca/wiki/Reference-Manual:-Events[Events]
+. https://github.com/utwente-db/eca/wiki/Reference-Manual:-Tweet-Generator[Tweet Generator]
+. https://github.com/utwente-db/eca/wiki/Reference-Manual:-Support-Functions[Support Functions]
+. https://github.com/utwente-db/eca/wiki/Reference-Manual:-Blocks[Blocks] (TODO: een per block)
 . Architecture
 
 === Extending the system yourself
 
-. https://github.com/utwente-db/eca-rule-engine/wiki/Reference-Manual:-Creating-Your-Own-Blocks[Creating Your Own Blocks]
+. https://github.com/utwente-db/eca/wiki/Reference-Manual:-Creating-Your-Own-Blocks[Creating Your Own Blocks]
