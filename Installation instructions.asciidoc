@@ -37,5 +37,6 @@ The ECA system needs Python 3.2 or higher. Python 3.3+ is advised.
 
 == Recent FireFox, Chrome, Safari browser
 
-TODO: Test it with different browsers
-TODO: No Internet Explorer
+Internet Explorer does not work, because it doesn't support server-side events.
+
+TODO: Test all browsers
