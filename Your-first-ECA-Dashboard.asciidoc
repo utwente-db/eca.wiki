@@ -1,0 +1,15 @@
+= Your first ECA Dashboard
+
+Let's call our first ECA Dashboard "test". To create a new ECA Dashboard, you should first make a copy of the template. You can do this by copying +template.py+ to +test.py+ as well as copying the folder +template_static+ to +test_static+ (make sure to copy all subfolders). +test.py+ contains your ECA rules. +test_static+ contains the webpages, CSS style sheets and Javascript libraries. In +test.py+ find the line with "root_content_path", uncomment it and configure it to "test_static'. In other words, it should now say
+
+----
+root_content_path = 'test_static'
+----
+
+You can test that it works by executing
+
+----
+python neca.py -s test.py
+----
+
+and then going to http://localhost:8080 with your browser. Your should see a welcoming page called "ECA Dashboard Template" with a moving graph on the bottom right.
