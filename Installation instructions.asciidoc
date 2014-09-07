@@ -1,0 +1,37 @@
+Below a few instructions for installing and starting ECA.
+
+= How to download
+
+If you are a GIT user, just "clone" this git repository in the usual way.
+
+If you are not a GIT user and do not want to become one, you can download the software by clicking on "Download ZIP" on the bottom right of the Home screen. Unpack the ZIP in some location of your own choice.
+
+= How to start
+
+Open a console window:
+
+. Windows: Use the Windows "Explorer" to go to the location where you unpacked the ZIP-file. Go to the "src" directory. Type "cmd" in the address bar.
+. Mac: Start the Terminal.app (it's in the Applications/Utilities folder). Go to the folder where you unpacked the ZIP-file with "cd <folder>".
+. Linux: You probably already have a console windows open. Go to the folder where you unpacked the ZIP-file with "cd <folder>".
+
+= Test to ensure that everything works properly
+
+To test to ensure that everything is working properly, first execute this command:
+
+----
+python neca.py -s template.py
+----
+
+Then go to http://localhost:8080 with your browser. You should see a welcoming page entitled "ECA Dashboard Template". On the bottom right, you should see a graph showing a moving line (it is real-time being updated).
+
+= Prerequisites
+
+== Python 3.2
+
+The ECA system needs Python 3.2 or higher. Python 3.3+ is advised.
+
+== Recent FireFox, Chrome, Safari browser
+
+Internet Explorer does not work, because it doesn't support server-side events.
+
+TODO: Test all browsers
