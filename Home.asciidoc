@@ -2,7 +2,7 @@ Welcome to the ECA wiki! The ECA system can be used to analyze a Twitter message
 
 The ECA language is an extension to Python. ECA stands for _Event-Condition-Action_; it is a concept derived from rule-based expert systems. The idea is that the incoming message stream generates events (such as a "new_tweet" event per incoming message). Python functions can be decorated with event and condition clauses. The event triggers the associated Python function. Each such function / rule 'fires' if its condition is met. If it fires, it executes the body of the function (the actions). Actions may dynamically update the visualization or produce a new (possibly user-defined) event that may trigger new sets of rules.
 
-*Prerequisites*: Python 3.3. Recent FireFox has been tested. Other browsers (Chrome, Safari Internet Explorer) have not been tested yet. For more details, see https://github.com/utwente-db/eca/wiki/Installation-instructions[Installation instructions]. (TODO: Geen Internet Explorer (heeft geen server-side events)).
+*Prerequisites*: Python 3.3. Recent FireFox has been tested. Other browsers (Chrome, Safari Internet Explorer) have not been tested yet, but should work as well. Internet Explorer does not work. For more details, see https://github.com/utwente-db/eca/wiki/Installation-instructions[Installation instructions].
 
 === Getting started
 
