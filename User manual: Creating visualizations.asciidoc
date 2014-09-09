@@ -1,8 +1,8 @@
 In https://github.com/utwente-db/eca/wiki/User-manual:-The-ECA-Python-extension[The ECA Python extension] we only saw the 'bare' ECA language. We didn't see anything related to visualization. Creating a visualization requires three parts:
 
 . A web page with a layout with _place holders_
-. Instantiation of the place holders with _blocks_
-. Dynamic updating of the blocks
+. Instantiation of the place holders with _blocks_ (in the web page)
+. Dynamic updating of the blocks (in your Python ECA program)
 
 A _block_ is an active visualization element such as a chart, a word cloud, or a list of tweets. Blocks are rectangular in shape and can be positioned in any way supported by HTML, typically in a grid-like layout. For this purpose, we included a CSS-file providing easy to use grid positioning following the _960 Grid System_.
 
@@ -10,7 +10,7 @@ A _block_ is an active visualization element such as a chart, a word cloud, or a
 
 = A layout with place holders
 
-Creating a layout with place holders is done by creating an HTML-file. The simplest way to do this, is to copy the provided +template_static/index.html+ and adapt it to your needs. The HTML-file is required to contain the following.
+Creating a layout with place holders is done by creating an HTML-file. The simplest way to do this, is to copy the provided +template_static+ folder and adapt it to your needs. The +index.html+ file is required to contain the following.
 
 (a) In the head, a number of style sheets need to be linked. Include the following lines under the <head> tag.
 ----
@@ -32,7 +32,10 @@ Creating a layout with place holders is done by creating an HTML-file. The simpl
 = Instantiation with blocks
 
 Empty place holders can be bound to an active visualization element. The example below binds a _rolling chart_ block to the place holder with +id+ "graph". There are many different chart types available, see https://github.com/utwente-db/eca/wiki/Reference-Manual:-Blocks[Blocks]. They are based on http://www.flotcharts.org/[Flot], a pure JavaScript plotting library for jQuery. The argument to +rolling_chart+ is its configuration. We refer to the Flot documentation for customizing the charts.
+
+Each block needs to be connected to one or more emit event names. The +events.connect+ line connects the +rolling_chart+ block to 'sample' events. This means that the browser will listen to +emit+ actions with the name 'sample'. 
 ----
+<script>
 block('#graph').rolling_chart({
     memory: 150,
     chart: {
@@ -45,6 +48,24 @@ block('#graph').rolling_chart({
         }
     }
 });
+events.connect('sample', '#graph');
+</script>
 ----
 
 = Dynamic updating of blocks
+
+A Python ECA file meant to drive a visualization, you need to add the line +root_content_path = '_folder_'+ to specify where the HTML/CSS/Javascript-content can be found.
+
+Blocks can be dynamically updated by emitting action messages. A rolling chart offers an +add+ action that dynamically adds a point to the chart. The example below adds the value +sample+ to the chart. 
+----
+emit('sample',{
+    'action': 'add',
+    'value': sample
+})
+----
+
+To start a thus created visualization, you need to execute +neca+ with the +-s+ option. This activates the embedded web server. The examples above are part of the +template+ example: The +template.py+ Python ECA file and the +template_static+ folder with the HTML/CSS/Javascript content. The command below starts the template.
+----
+python neca.py -s template.py
+----
+At first nothing seems to happen, because the +init+ event is only fired if a browser requests the HTML-file. With your browser, go to URL +http://localhost:8080+. This requests the +index.html+ file from the web server running on +localhost+ (your computer) on port 8080 (the default port for the embedded web server of +neca+). By requesting this page, the +init+ event is fired and the generation of the samples starts. Since the rolling chart on the page is connected to the emit event name 'sample', every emit with name 'sample' is received by the rolling chart, i.e., the newly created sample is added to the chart. You will see a real-time updated chart that randomly goes up and down.
