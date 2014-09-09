@@ -54,6 +54,7 @@ Notice the +fire+ function: it fires a new event with name 'sample' and as event
 
 The example below shows (a) how to analyze tweets with ECA and (b) how to emit output. The function +start_off_line_tweets+ can be used to read tweets from a file (one JSON object per line) and generate an event for each one. The events are generated in the same pace as they were originally tweeted. For simulation/analysis purposes, you can accelerate this with the +time_factor+. Using +time_factor=None+ just produces events for each tweet without any delay, just one after the other.
 
+The +emit+ function 'sends' output labelled with a name to whoever is listening. Without any listeners, the output is just displayed on the console. In https://github.com/utwente-db/eca/wiki/User-manual:-Creating-visualizations[Creating visualizations] it is explained how components on a web page can be bound to emits of a certain name. In this way, +emit+ can be used to display values and texts on a web page, but also to update charts and other visualizations in real-time.
 
 ----
 from eca import *
@@ -84,5 +85,7 @@ def tweet(ctx, e):
 ----
 
 = A few notes on events and rules
+
+
 
 = A few notes on method
