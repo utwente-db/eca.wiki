@@ -1,0 +1,50 @@
+In https://github.com/utwente-db/eca/wiki/User-manual:-The-ECA-Python-extension[The ECA Python extension] we only saw the 'bare' ECA language. We didn't see anything related to visualization. Creating a visualization requires three parts:
+
+. A web page with a layout with _place holders_
+. Instantiation of the place holders with _blocks_
+. Dynamic updating of the blocks
+
+A _block_ is an active visualization element such as a chart, a word cloud, or a list of tweets. Blocks are rectangular in shape and can be positioned in any way supported by HTML, typically in a grid-like layout. For this purpose, we included a CSS-file providing easy to use grid positioning following the _960 Grid System_.
+
+*_Note:_ The ECA rule engine does not work correctly with Internet Explorer. FireFox, Chrome, and Safari should work fine* (see https://github.com/utwente-db/eca/wiki/Getting-started:-Installation-instructions#prerequisites[Prerequisites]).
+
+= A layout with place holders
+
+Creating a layout with place holders is done by creating an HTML-file. The simplest way to do this, is to copy the provided +template_static/index.html+ and adapt it to your needs. The HTML-file is required to contain the following.
+
+(a) In the head, a number of style sheets need to be linked. Include the following lines under the <head> tag.
+----
+<link rel="stylesheet" href="/style/layout.css"/>
+<link rel="stylesheet" href="/style/theme.css"/>
+----
+
+(b) Also in the head, a number of scripts are needed. Include the following lines below the lines of (a).
+----
+<script src="/lib/jquery-2.1.1.min.js"></script>
+<script src="/lib/jquery.flot.min.js"></script>
+<script src="/lib/core.js"></script>
+<script src="/lib/charts.js"></script>
+<script src="/lib/log.js"></script>
+----
+
+(c) In the body, you need to provide a layout with place holders for the blocks. In the +body+ tag, include a +class+ attribute specifying the number of columns you want (e.g., +<body class="container_12">+). Then for each block specify its size in terms of the number of columns and rows. For example, +<div class="grid_6 vert_4">+ creates a place holder 6 columns wide and 4 rows deep. You may also attach an +id+ to such a place holder, for example, +<div id="graph" class="grid_8 vert_4">+. A place holder may be empty or contain HTML content. A +<div class="clear"></div>+ starts a new row. +template_static/index.html+ and other +index.html+ files in the +demo+ folder contain examples.
+
+= Instantiation with blocks
+
+Empty place holders can be bound to an active visualization element. The example below binds a _rolling chart_ block to the place holder with +id+ "graph". There are many different chart types available, see https://github.com/utwente-db/eca/wiki/Reference-Manual:-Blocks[Blocks]. They are based on http://www.flotcharts.org/[Flot], a pure JavaScript plotting library for jQuery. The argument to +rolling_chart+ is its configuration. We refer to the Flot documentation for customizing the charts.
+----
+block('#graph').rolling_chart({
+    memory: 150,
+    chart: {
+        yaxis:{
+            min: -100,
+            max: 100
+        },
+        xaxis: {
+            show: false
+        }
+    }
+});
+----
+
+= Dynamic updating of blocks
