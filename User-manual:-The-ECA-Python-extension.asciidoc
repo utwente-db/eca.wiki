@@ -36,6 +36,7 @@ def clip(lower, value, upper):
     return max(lower, min(value, upper))
 
 @event('sample')
+@condition(lambda c,e: c.count < 100)
 def generate_sample(ctx, e):
     ctx.count += 1
 
@@ -49,6 +50,7 @@ def generate_sample(ctx, e):
     fire('sample', {'previous': sample}, delay=0.05)
 ----
 Notice the +fire+ function: it fires a new event with name 'sample' and as event data a Python dict with entry +previous+ set to zero. This is the way to pass values or other data with an event. The function +generate_sample+ is attached to this new event 'sample'. It increases the counter, produces a new value for the sample and prints it. It then fires a new 'sample' event, but now with the increased or decreased value. The event is not immediately fired, but with a delay of 0.05. Firing a certain event from its action is similar to recursively calling a function from its own body. Here it chains the event so that it is fired again and again.
+The +@condition+ clause is used to only have the rule executed if the counter is smaller than 100. In other words, the chaining stops at 100 samples.
 
 = Analyzing tweets and emitting output
 
@@ -86,6 +88,8 @@ def tweet(ctx, e):
 
 = A few notes on events and rules
 
-
+You can attach more than one action function to the same event. Just define two or more functions and precede each with an +@event+ clause for the same event name. The order in which these action functions is not deterministic, i.e., you may observe any order. You may also fire more than one event in one action. These will be fired in the specified order.
 
 = A few notes on method
+
+This is exactly how you are intended to proceed when developing a TweetBoard: start simple. With a few lines, you can have a working prototype of a dashboard with a simple visualization. One can then iteratively add more functionality and visualizations or improve the existing ones. Each such addition or improvement typically involves just the addition of a few rules or the replacement of a few rules by others. In this way, the dashboard gradually grows and improves with a working prototype after each iteration.
