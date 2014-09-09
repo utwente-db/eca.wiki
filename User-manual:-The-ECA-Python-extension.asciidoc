@@ -50,6 +50,39 @@ def generate_sample(ctx, e):
 ----
 Notice the +fire+ function: it fires a new event with name 'sample' and as event data a Python dict with entry +previous+ set to zero. This is the way to pass values or other data with an event. The function +generate_sample+ is attached to this new event 'sample'. It increases the counter, produces a new value for the sample and prints it. It then fires a new 'sample' event, but now with the increased or decreased value. The event is not immediately fired, but with a delay of 0.05. Firing a certain event from its action is similar to recursively calling a function from its own body. Here it chains the event so that it is fired again and again.
 
-= Emitting output
+= Analyzing tweets and emitting output
+
+The example below shows (a) how to analyze tweets with ECA and (b) how to emit output. The function +start_off_line_tweets+ can be used to read tweets from a file (one JSON object per line) and generate an event for each one. The events are generated in the same pace as they were originally tweeted. For simulation/analysis purposes, you can accelerate this with the +time_factor+. Using +time_factor=None+ just produces events for each tweet without any delay, just one after the other.
+
+
+----
+from eca import *
+
+from eca.generators import start_offline_tweets
+import datetime
+import textwrap
+
+@event('init')
+def setup(ctx, e):
+   start_offline_tweets('batatweets.txt', time_factor=100000, event_name='chirp')
+
+@event('chirp')
+def tweet(ctx, e):
+   # we receive a tweet
+   tweet = e.data
+
+   # parse date
+   time = datetime.datetime.strptime(tweet['created_at'], '%a %b %d %H:%M:%S %z %Y')
+
+   # nicify text
+   text = textwrap.fill(tweet['text'],initial_indent='    ', subsequent_indent='    ')
+
+   # generate output
+   output = "[{}] {} (@{}):\n{}".format(time, tweet['user']['name'], tweet['user']['screen_name'], text)
+   emit('tweet', output)
+
+----
+
+= A few notes on events and rules
 
 = A few notes on method
