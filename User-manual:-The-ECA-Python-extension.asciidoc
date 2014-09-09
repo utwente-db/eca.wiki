@@ -2,9 +2,11 @@
 
 ECA stands for _Event-Condition-Action_. These are the three clauses of an ECA-rule. The _actions_ are specified with a normal Python function. The _event_ clause binds an event to the Python function. It determines that the Python function with the actions is executed whenever the event occurs. The _condition_ clause is optional. It can be used to specify under which additional conditions the actions should be executed. 
 
+=== Event and context data
+
 An event can carry *event data*. For example, an incoming tweet may trigger a +tweet+ event. This event will carry all data of the tweet, i.e., all JSON data the Twitter API provides including the message, the user who sent it, the time, possibly coordinates, etc. Furthermore, an event occurs within a certain *session*. The session can carry *context data*. You don't need to understand everything about sessions; just remember that global variables are bad. Any data that you need to have accessible by your ECA rules, put them in the context.
 
-Let's have a look at a small example:
+=== A simple example
 
 ----
 from eca import *
@@ -16,11 +18,37 @@ def setup(ctx, e):
 
 The first line imports the ECA extension. The line +@event('init')+ binds the Python function +setup+ to the event +init+. The +init+ event is a special event that is fired when the system starts (this is not entirely correct but suffices for now, see https://github.com/utwente-db/eca/wiki/Reference-Manual:-Events[Reference Manual: Events] for details). The function itself initializes the variable +cnt+ to zero. Observe that this variable is not declared globally, but as part of the context +ctx+. An action function (here +setup+) always receives the context and the event object as parameters.
 
-= The Event object
+=== Firing events
 
-= The Context object
+What we are now going to do, is to continuously increase/decrease this counter with a random value between -5 and +5 clipped to -100 and +100. We don't do this with a loop, but by firing a +sample+ event whose action is supposed to generate a new sample based on the previous one. Therefore, the +sample+ event carries a specific value in its event data, namely the previous value.
 
-= Firing events
+----
+from eca import *
+import random
+
+@event('init')
+def setup(ctx, e):
+    ctx.count = 0
+    fire('sample', {'previous': 0.0})
+
+# define a normal Python function
+def clip(lower, value, upper):
+    return max(lower, min(value, upper))
+
+@event('sample')
+def generate_sample(ctx, e):
+    ctx.count += 1
+
+    # base sample on previous one
+    sample = clip(-100, e.previous + random.uniform(+5.0, -5.0), 100)
+
+    # print the sample on the console
+    print('Sample '+str(ctx.count)+': '+str(sample))
+
+    # chain event
+    fire('sample', {'previous': sample}, delay=0.05)
+----
+
 
 = Emitting output
 
