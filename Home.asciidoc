@@ -2,14 +2,14 @@ Welcome to the ECA wiki! The ECA system can be used to analyze a Twitter message
 
 The ECA language is an extension to Python. ECA stands for _Event-Condition-Action_; it is a concept derived from rule-based expert systems. The idea is that the incoming message stream generates events (such as a "new_tweet" event per incoming message). Python functions can be decorated with event and condition clauses. The event triggers the associated Python function. Each such function / rule 'fires' if its condition is met. If it fires, it executes the body of the function (the actions). Actions may dynamically update the visualization or produce a new (possibly user-defined) event that may trigger new sets of rules.
 
-*Prerequisites*: Python 3.3. Recent FireFox has been tested. Other browsers (Chrome, Safari Internet Explorer) have not been tested yet, but should work as well. Internet Explorer does not work. For more details, see https://github.com/utwente-db/eca/wiki/Installation-instructions[Installation instructions].
+*Prerequisites*: Python 3.3. Recent FireFox has been tested. Other browsers (Chrome, Safari Internet Explorer) have not been tested yet, but should work as well. Internet Explorer does not work. For more details, see https://github.com/utwente-db/eca/wiki/Getting-started:-Installation-instructions[Installation instructions].
 
 === Getting started
 
-. https://github.com/utwente-db/eca/wiki/Installation-instructions[Installation instructions]
-. https://github.com/utwente-db/eca/wiki/Your-first-ECA-Dashboard[Your first ECA Dashboard]
-. https://github.com/utwente-db/eca/wiki/Debugging[Debugging]
-. https://github.com/utwente-db/eca/wiki/Known-problems[Known problems]
+. https://github.com/utwente-db/eca/wiki/Getting-started:-Installation-instructions[Installation instructions]
+. https://github.com/utwente-db/eca/wiki/Getting-started:-Your-first-ECA-Dashboard[Your first ECA Dashboard]
+. https://github.com/utwente-db/eca/wiki/Getting-started:-Debugging[Debugging]
+. https://github.com/utwente-db/eca/wiki/Getting-started:-Known-problems[Known problems]
 
 === User Manual
 
@@ -22,9 +22,9 @@ The ECA language is an extension to Python. ECA stands for _Event-Condition-Acti
 . https://github.com/utwente-db/eca/wiki/Reference-Manual:-Events[Events]
 . https://github.com/utwente-db/eca/wiki/Reference-Manual:-Tweet-Generator[Tweet Generator]
 . https://github.com/utwente-db/eca/wiki/Reference-Manual:-Support-Functions[Support Functions]
-. https://github.com/utwente-db/eca/wiki/Reference-Manual:-Blocks[Blocks] (TODO: een per block)
+. https://github.com/utwente-db/eca/wiki/Reference-Manual:-Blocks[Blocks] (TODO: een pagina per block)
 . Architecture
 
 === Extending the system yourself
 
-. https://github.com/utwente-db/eca/wiki/Reference-Manual:-Creating-Your-Own-Blocks[Creating Your Own Blocks]
+. https://github.com/utwente-db/eca/wiki/Extending:-Creating-Your-Own-Blocks[Creating Your Own Blocks]
