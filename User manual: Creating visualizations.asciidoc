@@ -6,4 +6,4 @@ In https://github.com/utwente-db/eca/wiki/User-manual:-The-ECA-Python-extension[
 
 A _block_ is an active visualization element such as a chart, a word cloud, or a list of tweets. Blocks are rectangular in shape and can be positioned in any way supported by HTML, typically in a grid-like layout. For this purpose, we included a CSS-file providing easy to use grid positioning following the _960 Grid System_.
 
-*_Note:_ The ECA rule engine does not work correctly with Internet Explorer. FireFox, Chrome, and Safari should work fine* (see https://github.com/utwente-db/eca/wiki/Installation-instructions#prerequisites[Prerequisites]).
+*_Note:_ The ECA rule engine does not work correctly with Internet Explorer. FireFox, Chrome, and Safari should work fine* (see https://github.com/utwente-db/eca/wiki/Getting-started:-Installation-instructions#prerequisites[Prerequisites]).
