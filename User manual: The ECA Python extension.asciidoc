@@ -20,7 +20,7 @@ The first line imports the ECA extension. The line +@event('init')+ binds the Py
 
 === Firing events
 
-What we are now going to do, is to continuously increase/decrease this counter with a random value between -5 and +5 clipped to -100 and +100. We don't do this with a loop, but by firing a +sample+ event whose action is supposed to generate a new sample based on the previous one. Therefore, the +sample+ event carries a specific value in its event data, namely the previous value.
+What we are now going to do, is to continuously increase/decrease this counter with a random value between -5 and 5 clipped to -100 and 100. We don't do this with a loop, but by firing a +sample+ event whose action is supposed to generate a new sample based on the previous one. Therefore, the +sample+ event carries a specific value in its event data, namely the previous value.
 
 ----
 from eca import *
@@ -48,7 +48,7 @@ def generate_sample(ctx, e):
     # chain event
     fire('sample', {'previous': sample}, delay=0.05)
 ----
-
+Notice the +fire+ function: it fires a new event with name 'sample' and as event data a Python dict with entry +previous+ set to zero. This is the way to pass values or other data with an event. The function +generate_sample+ is attached to this new event 'sample'. It increases the counter, produces a new value for the sample and prints it. It then fires a new 'sample' event, but now with the increased or decreased value. The event is not immediately fired, but with a delay of 0.05. Firing a certain event from its action is similar to recursively calling a function from its own body. Here it chains the event so that it is fired again and again.
 
 = Emitting output
 
