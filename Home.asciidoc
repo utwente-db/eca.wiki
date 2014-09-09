@@ -15,6 +15,7 @@ The ECA language is an extension to Python. ECA stands for _Event-Condition-Acti
 
 . https://github.com/utwente-db/eca/wiki/User-manual:-The-ECA-Python-extension[The ECA Python extension]
 . https://github.com/utwente-db/eca/wiki/User-manual:-Creating-visualizations[Creating Visualizations]
+. https://github.com/utwente-db/eca/wiki/User-manual:-Interaction[Interaction]
 
 === Reference Manual
 
