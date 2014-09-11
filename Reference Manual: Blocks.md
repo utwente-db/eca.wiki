@@ -15,7 +15,11 @@ Other blocks on the roadmap for future implementation:
 Actions
 =======
 
-Block actions have been divided into groups. The groups correspond to (pie chart, bar chart, word cloud), (log, tweet list), (rolling chart), and (normal x-y charts).
+Block actions have been divided into groups. The groups correspond to 
+  - [Category blocks](https://github.com/utwente-db/eca/wiki/Reference-Manual:-Category-blocks): pie chart, bar chart, word cloud,
+  - Log and Tweet list,
+  - Rolling chart, and 
+  - Normal x-y charts.
 
 Actions are always emitted as follows:
 
