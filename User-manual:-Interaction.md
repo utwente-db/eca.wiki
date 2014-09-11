@@ -1,0 +1,1 @@
+TODO: Explain how to develop a HTML-form and let it fire an event in ECA with the associated form data. Refer to demos drinks.py and chat.py
