@@ -1,0 +1,1 @@
+TODO: Per-clause description with all parameters and details for @event, @condition, fire, fire_global, emit, shutdown, spawn_context?
