@@ -1,12 +1,12 @@
 The following blocks are supported:
   - Log
   - Tweet list
-  - Word cloud
+  - [Word cloud](https://github.com/utwente-db/eca/wiki/Reference-Manual:-Category-blocks)
   - Charts:
     - rolling_chart
-    - pie_chart
-    - bar_chart (bar per category)
-    - normal x,y (this is a group of charts)
+    - [Pie chart](https://github.com/utwente-db/eca/wiki/Reference-Manual:-Category-blocks)
+    - [Bar chart](https://github.com/utwente-db/eca/wiki/Reference-Manual:-Category-blocks) (bar per category)
+    - [Normal x-y chart](https://github.com/utwente-db/eca/wiki/Reference-Manual:-Normal-X-Y-Chart) (this is a group of charts)
 
 Other blocks on the roadmap for future implementation:
   - Map
@@ -19,7 +19,7 @@ Block actions have been divided into groups. The groups correspond to
   - [Category blocks](https://github.com/utwente-db/eca/wiki/Reference-Manual:-Category-blocks): pie chart, bar chart, word cloud,
   - Log and Tweet list,
   - Rolling chart, and 
-  - Normal x-y charts.
+  - [Normal x-y chart](https://github.com/utwente-db/eca/wiki/Reference-Manual:-Normal-X-Y-Chart).
 
 Actions are always emitted as follows:
 
