@@ -1,6 +1,6 @@
 The following blocks are supported:
-  - Log
-  - Tweet list
+  - [Log](https://github.com/utwente-db/eca/wiki/Reference-Manual:-Log-Tweetlist)
+  - [Tweet list](https://github.com/utwente-db/eca/wiki/Reference-Manual:-Log-Tweetlist)
   - [Word cloud](https://github.com/utwente-db/eca/wiki/Reference-Manual:-Category-blocks)
   - Charts:
     - [Rolling chart](https://github.com/utwente-db/eca/wiki/Reference-Manual:-Rolling-Chart)
@@ -17,7 +17,7 @@ Actions
 
 Block actions have been divided into groups. The groups correspond to 
   - [Category blocks](https://github.com/utwente-db/eca/wiki/Reference-Manual:-Category-blocks): pie chart, bar chart, word cloud,
-  - Log and Tweet list,
+  - [Log and Tweet list](https://github.com/utwente-db/eca/wiki/Reference-Manual:-Log-Tweetlist),
   - [Rolling chart](https://github.com/utwente-db/eca/wiki/Reference-Manual:-Rolling-Chart), and 
   - [Normal x-y chart](https://github.com/utwente-db/eca/wiki/Reference-Manual:-Normal-X-Y-Chart).
 
