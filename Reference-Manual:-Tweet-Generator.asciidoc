@@ -1,6 +1,6 @@
 = Tweet Generator
 
-TODO: explain function
+TODO: explain function start_offline_tweets
 
 = Tweet collections
 
