@@ -1,1 +1,35 @@
-TODO: Per-clause description with all parameters and details for @event, @condition, fire, fire_global, emit, shutdown, spawn_context?
+This page is a reference for the core event handling and rule writing functions. The core module is easiest to import with:
+```python
+from eca import *
+```
+Which gives you access to the following:
+
+## Rules Declarations
+
+### event
+
+### condition
+
+
+## Firing and Emitting
+
+### fire
+
+### fire_global
+
+### emit
+
+## Advanced Use
+
+### shutdown
+
+### auxiliary
+
+### register_auxiliary
+
+## Multiple Rule sets
+
+### Rules
+
+### spawn_context
+
