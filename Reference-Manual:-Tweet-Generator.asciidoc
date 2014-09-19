@@ -1,6 +1,18 @@
 = Tweet Generator
 
-TODO: explain function start_offline_tweets
+To receive an event per tweet, you can use the `start_offline_tweets` function in the `eca.generators` module. The https://github.com/utwente-db/eca/blob/master/demos/tweet_rules.py[demos/tweet_rules.py] demo shows this function in use.
+
+== start_offline_tweets
+```python
+start_offline_tweets(data_file, event_name='tweet', aux_name='tweeter', time_factor=1000)
+```
+
+Starts an offline tweet event generator that creates a single event per tweet.
+
+  - `data_file`: the filename of the datafile to use
+  - `event_name`: optional event name to use. If left out, the default of 'tweet' will be used
+  - `aux_name`: optional name of the auxiliary object stored in the context.
+  - `time_factor`: the ratio between real time and replayed time in the 'seconds per seconds' unit. If `None` is give, the tweets are replayed at the highest possible speed.
 
 = Tweet collections
 
