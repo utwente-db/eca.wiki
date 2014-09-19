@@ -1,5 +1,5 @@
 Form block (form)
---------------------------------------
+========
 
 The `form` block creates a form targetted at a specific url.
 
