@@ -7,6 +7,7 @@ The following blocks are supported:
     - [Pie chart](https://github.com/utwente-db/eca/wiki/Reference-Manual:-Category-blocks)
     - [Bar chart](https://github.com/utwente-db/eca/wiki/Reference-Manual:-Category-blocks) (bar per category)
     - [Normal x-y chart](https://github.com/utwente-db/eca/wiki/Reference-Manual:-Normal-X-Y-Chart) (this is a group of charts)
+  - [Form](https://github.com/utwente-db/eca/wiki/Reference-Manual:-Form)
 
 Other blocks on the roadmap for future implementation:
   - Map
