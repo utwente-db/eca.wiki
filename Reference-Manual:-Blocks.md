@@ -11,7 +11,6 @@ The following blocks are supported:
 
 Other blocks on the roadmap for future implementation:
   - Map
-  - Form
 
 Actions
 =======
