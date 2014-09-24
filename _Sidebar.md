@@ -24,3 +24,6 @@ Reference Manual
     - [[Rolling chart| Reference Manual: Rolling Chart]] (`rolling_chart`)
     - [[Form|Reference Manual: Form]] (`form`)
 
+Extending the System
+--------------------
+  - [[Creating your own Blocks|Extending: Creating Your Own Blocks]]
