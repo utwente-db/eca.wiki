@@ -16,7 +16,7 @@ events.connect('eventname', '#selector');
 ```
 
 ### Block reference
-The following blocks are available (each with their name):
+The following blocks are available (each with their constructor name):
   - Textual display
     - [[Log|Reference Manual: Log]] (`log`)
     - [[Tweet list|Reference Manual: Tweet List]] (`tweets`)
