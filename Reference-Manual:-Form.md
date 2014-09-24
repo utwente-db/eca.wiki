@@ -1,7 +1,6 @@
-```javascript
-form()
-```
-The form block creates a form targetted at a specific url.
+**Constructor**: `form`
+
+**Description**: The form block creates a form targetted at a specific url.
 
 ## Configuration
 
@@ -21,6 +20,19 @@ The form block creates a form targetted at a specific url.
 The form block has no actions.
 
 ## Supported form elements
+
+The form block takes part of its configuration in the form of already available HTML inside the block container. For this block to actually be effective, the container needs at least a `<form>` tag with a `<input type="submit"/>` inside of it. Other form components inside the `<form>` are used to determine what information is sent to the rules server.
+
+The following example form sends a name and a description:
+```html
+<div id="demoblock" class="grid_6 vert_2">
+    <form>
+        <input name="name" type="text"></input>
+        <textarea name="description"></textarea>
+        <input type="submit" />
+    </form>
+</div>
+```
 
 The form block supports:
   - `textarea`
