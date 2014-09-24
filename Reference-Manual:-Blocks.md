@@ -1,16 +1,41 @@
-The following blocks are supported:
-  - [Log](https://github.com/utwente-db/eca/wiki/Reference-Manual:-Log-Tweetlist)
-  - [Tweet list](https://github.com/utwente-db/eca/wiki/Reference-Manual:-Log-Tweetlist)
-  - [Word cloud](https://github.com/utwente-db/eca/wiki/Reference-Manual:-Category-blocks)
-  - Charts:
-    - [Rolling chart](https://github.com/utwente-db/eca/wiki/Reference-Manual:-Rolling-Chart)
-    - [Pie chart](https://github.com/utwente-db/eca/wiki/Reference-Manual:-Category-blocks)
-    - [Bar chart](https://github.com/utwente-db/eca/wiki/Reference-Manual:-Category-blocks) (bar per category)
-    - [Normal x-y chart](https://github.com/utwente-db/eca/wiki/Reference-Manual:-Normal-X-Y-Chart) (this is a group of charts)
-  - [Form](https://github.com/utwente-db/eca/wiki/Reference-Manual:-Form)
+Blocks are the elements used to built the dashboard user interface. See the [[Creating visualisations|User manual: Creating visualizations]] manual for details on how to use these blocks. Here we only provide a very short overview.
 
-Other blocks on the roadmap for future implementation:
-  - Map
+**Block instantiation**: Instantiation blocks through the javascript `block` function which takes a single jQuery selector, DOM element or jQuery object as argument. Call the blocks constructor function on the returned block object. Example of constructing a [[Rolling chart|Reference Manual: Rolling Chart]]:
+```javascript
+block('#selector').rolling_chart();
+```
+**Block configuration**: Blocks are configured by passing a `config` argument to the block constructor. The config argument must be an object. Example of passing configuration to a block constructor:
+```javascript
+block('#selector').rolling_chart({
+  memory: 20
+});
+```
+**Block actions**: Blocks can receive emissions from the rules invoking certain actions on the block. To connect an emission name to a block, use the `events.connect` function. The `events.connect` function takes an event name as first argument, and a jQuery selector, DOM element or jQuery object as second argument. Example:
+```javascript
+events.connect('eventname', '#selector');
+```
+
+### Block reference
+The following blocks are available (each with their name):
+  - Textual display
+    - [[Log|Reference Manual: Log]] (`log`)
+    - [[Tweet list|Reference Manual: Tweet List]] (`tweets`)
+  - Category visualisation
+    - [[Word cloud|Reference Manual: Word Cloud]] (`wordcloud`)
+    - [[Pie chart|Reference Manual: Pie Chart]] (`piechart`)
+    - [[Bar chart|Reference Manual: Bar Chart]] (`barchart`)
+  - Other visualisation
+    - [[X-Y chart|Reference Manual: X-Y Chart]] (`linechart`)
+    - [[Rolling chart| Reference Manual: Rolling Chart]] (`rolling_chart`)
+  - Interaction
+    - [[Form|Reference Manual: Form]] (`form`)
+
+
+
+
+***
+
+Everything below this ^ line is old
 
 Actions
 =======
