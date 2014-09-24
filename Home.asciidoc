@@ -24,13 +24,6 @@ The ECA language is an extension to Python. ECA stands for _Event-Condition-Acti
 . https://github.com/utwente-db/eca/wiki/Reference-Manual:-Tweet-Generator[Tweet Generator]
 . https://github.com/utwente-db/eca/wiki/Reference-Manual:-Support-Functions[Support Functions]
 . https://github.com/utwente-db/eca/wiki/Reference-Manual:-Blocks[Blocks]
-.. https://github.com/utwente-db/eca/wiki/Reference-Manual:-Log[Log]
-.. https://github.com/utwente-db/eca/wiki/Reference-Manual:-Tweet-List[Tweet list]
-.. https://github.com/utwente-db/eca/wiki/Reference-Manual:-Word-Cloud[Word cloud]
-.. https://github.com/utwente-db/eca/wiki/Reference-Manual:-Pie-Chart[Pie chart]
-.. https://github.com/utwente-db/eca/wiki/Reference-Manual:-Bar-Chart[Bar chart]
-.. https://github.com/utwente-db/eca/wiki/Reference-Manual:-X-Y-Chart[X-Y chart]
-.. https://github.com/utwente-db/eca/wiki/Reference-Manual:-Form[Form]
 . Architecture
 
 === Extending the system yourself
