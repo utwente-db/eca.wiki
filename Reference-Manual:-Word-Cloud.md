@@ -2,6 +2,8 @@
 
 **Description**: Displays a word cloud. We use the terms 'word' and 'category' synonymously for this block.
 
+**Required files**: `lib/wordcloud.js`, `style/wordcloud.css`
+
 ## Configuration
 
 ```javascript
@@ -31,3 +33,22 @@ Updates the block by adding the given value to the given categories current valu
 
 Resets the block to its original state.
 
+## Styling the word cloud
+
+If you want to override the default styling of the word cloud, you need to add your own CSS rules to the theme file, or to a new css file you link in your pages.
+
+The easiest way to create your own style is to add a custom class to the container. Using `foo` as example class, you need the following css rules:
+
+```css
+div.jqcloud.foo span.w10 { /* properties here */ }
+div.jqcloud.foo span.w9 { /* properties here */ }
+div.jqcloud.foo span.w8 { /* properties here */ }
+div.jqcloud.foo span.w7 { /* properties here */ }
+div.jqcloud.foo span.w6 { /* properties here */ }
+div.jqcloud.foo span.w5 { /* properties here */ }
+div.jqcloud.foo span.w4 { /* properties here */ }
+div.jqcloud.foo span.w3 { /* properties here */ }
+div.jqcloud.foo span.w2 { /* properties here */ }
+div.jqcloud.foo span.w1 { /* properties here */ }
+```
+The base styling can be seen in [template_static/style/wordcloud.css](https://github.com/utwente-db/eca/blob/master/template_static/style/wordcloud.css).
