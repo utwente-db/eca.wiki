@@ -2,7 +2,7 @@
 
 **Description**: A list of log entries. Log entries are simple text without any conversion except for escaping of HTML-sensitive characters.
 
-**Required files**: `lib/log.js`, `style/layout.css`
+**Required files**: `lib/log.js`
 
 ## Configuration
 
