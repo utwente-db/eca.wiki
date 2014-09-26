@@ -2,6 +2,8 @@
 
 **Description**: The form block creates a form targetted at a specific url.
 
+**Required files**: `lib/form.js`
+
 ## Configuration
 
 ```javascript
