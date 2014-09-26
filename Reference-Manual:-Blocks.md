@@ -16,6 +16,8 @@ events.connect('eventname', '#selector');
 ```
 
 ### Block reference
+There is a reference page for each block. On the page, you will find the constructor name, the configuration options and their default values (listed in a code block under the 'Configuration' header), the list of actions the block supports, and optional notes.
+
 The following blocks are available (each with their constructor name):
   - Textual display
     - [[Log|Reference Manual: Log]] (`log`)
