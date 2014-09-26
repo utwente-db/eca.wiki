@@ -1,6 +1,6 @@
 **Constructor**: `wordcloud`
 
-**Description**: Displays a word cloud.
+**Description**: Displays a word cloud. We use the terms 'word' and 'category' synonymously for this block.
 
 ## Configuration
 
