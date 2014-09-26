@@ -2,7 +2,7 @@
 
 **Description**: A simple line chart plotting pairs of x,y values.
 
-**Required files**: `lib/charts.js`
+**Required files**: `lib/charts.js` (+ `lib/jquery.flot.min.js`)
 
 ## Configuration
 
