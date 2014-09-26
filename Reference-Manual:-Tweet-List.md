@@ -2,7 +2,7 @@
 
 **Description**: Displays a tweet list with minimal formatting and a configurable backlog.
 
-**Required files**: `lib/jquery-2.1.1.min.js`, `lib/tweets.js`, `style/layout.css`, `style/theme.css`
+**Required files**: `lib/tweets.js` (+ `lib/jquery-2.1.1.min.js`), `style/layout.css`, `style/theme.css`
 
 ## Configuration
 
