@@ -2,6 +2,8 @@
 
 **Description**: Displays a tweet list with minimal formatting and a configurable backlog.
 
+**Required files**: `lib/tweets.js`, `style/layout.css`, `style/theme.css`
+
 ## Configuration
 
 ```javascript
