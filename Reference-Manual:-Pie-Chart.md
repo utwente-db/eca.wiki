@@ -2,7 +2,7 @@
 
 **Description**: Displays a pie chart with a slice for every category added to the block.
 
-**Required files**: `lib/charts.js` (+ `lib/jquery-2.1.1.min.js`, `lib/jquery.flot.min.js`, `lib/jquery.flot.pie.js`), `lib/jquery.`
+**Required files**: `lib/charts.js` (+ `lib/jquery.flot.min.js`, `lib/jquery.flot.pie.js`)
 
 ## Configuration
 
