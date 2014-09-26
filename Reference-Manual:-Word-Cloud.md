@@ -2,7 +2,7 @@
 
 **Description**: Displays a word cloud. We use the terms 'word' and 'category' synonymously for this block.
 
-**Required files**: `lib/wordcloud.js`, `style/wordcloud.css`
+**Required files**: `lib/wordcloud.js` (+ `lib/jquery-2.1.1.min.js`), `style/wordcloud.css`
 
 ## Configuration
 
