@@ -2,6 +2,8 @@
 
 **Description**: A list of log entries. Log entries are simple text without any conversion except for escaping of HTML-sensitive characters.
 
+**Required files**: `lib/log.js`
+
 ## Configuration
 
 _No configurable options._
