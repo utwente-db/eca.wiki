@@ -2,6 +2,8 @@
 
 **Description**: The rolling chart creates a line chart to which points can be added. It keeps a configurable backlog of old points, effectively rolling over the last N points. This block uses [Flot](http://www.flotcharts.org/) as its backend.
 
+**Required files**: `lib/charts.js` (+ `lib/jquery.flot.min.js`)
+
 ## Configuration
 
 ```javascript
