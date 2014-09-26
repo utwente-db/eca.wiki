@@ -2,6 +2,8 @@
 
 **Description**: A simple line chart plotting pairs of x,y values.
 
+**Required files**: `lib/charts.js`
+
 ## Configuration
 
 ```javascript
