@@ -2,6 +2,8 @@
 
 **Description**: Displays a bar chart with a bar for each category. The barchart has limited support for multiple series.
 
+**Required files**: `lib/charts.js` (+ `lib/jquery-2.1.1.min.js`, `lib/jquery.flot.min.js`, `lib/jquery.flot.categories.min.js`), `lib/jquery.`
+
 ## Configuration
 
 ```javascript
