@@ -2,6 +2,8 @@
 
 ECA stands for _Event-Condition-Action_. These are the three clauses of an ECA-rule. The _actions_ are specified with a normal Python function. The _event_ clause binds an event to the Python function. It determines that the Python function with the actions is executed whenever the event occurs. The _condition_ clause is optional. It can be used to specify under which additional conditions the actions should be executed. 
 
+Since ECA is just an extension to Python, you can do whatever you can do in Python. We refer to the https://docs.python.org/3/[Python documentation].
+
 === Event and context data
 
 An event can carry *event data*. For example, an incoming tweet may trigger a +tweet+ event. This event will carry all data of the tweet, i.e., all JSON data the Twitter API provides including the message, the user who sent it, the time, possibly coordinates, etc. Furthermore, an event occurs within a certain *session*. The session can carry *context data*. You don't need to understand everything about sessions; just remember that global variables are bad. Any data that you need to have accessible by your ECA rules, put them in the context.
