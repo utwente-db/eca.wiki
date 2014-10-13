@@ -11,6 +11,7 @@
     filter_function: function(cat, val, max) { return true },
     series: {
         'default': {
+            data: {},
             label: "default",
             bars: {
                 show: true,
