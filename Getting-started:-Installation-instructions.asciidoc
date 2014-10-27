@@ -10,7 +10,7 @@ If you are not a GIT user and do not want to become one, you can download the so
 
 Open a console window:
 
-. Windows: Use the Windows "Explorer" to go to the location where you unpacked the ZIP-file. Go to the "src" directory. Type "cmd" in the address bar.
+. Windows: Use the Windows "Explorer" to go to the location where you unpacked the ZIP-file. Go to the "eca-master" directory. Type "cmd" in the address bar.
 . Mac: Start the Terminal.app (it's in the Applications/Utilities folder). Go to the folder where you unpacked the ZIP-file with "cd <folder>".
 . Linux: You probably already have a console windows open. Go to the folder where you unpacked the ZIP-file with "cd <folder>".
 
