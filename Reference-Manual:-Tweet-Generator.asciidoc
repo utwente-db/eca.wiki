@@ -15,7 +15,7 @@ Starts an offline tweet event generator that creates a single event per tweet.
   - `event_name`: optional event name to use. If left out, the default of 'tweet' will be used
   - `aux_name`: optional name of the auxiliary object stored in the context.
   - `time_factor`: the ratio between real time and replayed time in the 'seconds per seconds' unit. If `None` is give, the tweets are replayed at the highest possible speed.
-  - `arff_file`: the filename of the additional ARFF file to merge while generating tweets
+  - `arff_file`: the filename of the additional ARFF file to merge while generating tweets. Generated tweets will have an `extra` field with a dictionary containing all attributes from the ARFF file.
 
 = Tweet collections
 
