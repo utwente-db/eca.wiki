@@ -8,8 +8,6 @@ The ECA language is an extension to Python. ECA stands for _Event-Condition-Acti
 
 . https://github.com/utwente-db/eca/wiki/Getting-started:-Installation-instructions[Installation instructions]
 . https://github.com/utwente-db/eca/wiki/Getting-started:-Your-first-ECA-Dashboard[Your first ECA Dashboard]
-. https://github.com/utwente-db/eca/wiki/Getting-started:-Debugging[Debugging]
-. https://github.com/utwente-db/eca/wiki/Getting-started:-Known-problems[Known problems]
 
 === User Manual
 
