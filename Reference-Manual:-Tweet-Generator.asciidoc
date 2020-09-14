@@ -22,7 +22,9 @@ Starts an offline tweet event generator that creates a single event per tweet.
 The ECA system can stream tweet collections from files or URLs. We provide a number of tweet collections (from 2010/2011 except bata2013 and bata2014):
 
 - http://library.ewi.utwente.nl/ecadata/batatweets.txt[_bata2013_] and http://library.ewi.utwente.nl/ecadata/bata_2014.txt[_bata2014_]: The "batavierenrace" is an annual estafette run between Nijmegen and Enschede in The Netherlands. The tweet collection holds the tweets collected from the 2013 and the 2014 editions, respectively.
-- http://library.ewi.utwente.nl/ecadata/sports.txt[_sports_]: Collection of English tweets that discuss different sport events. Messages are classified to be sports by using OpenCalais (expect some noise).
+- http://library.ewi.utwente.nl/ecadata/sports-20191117.txt[_sports_]: Collection of tweets about sports (about 2.7GB) collected on November 17th 2019.  Keywords used for collection: baseball basketball volleyball tennis cricket soccer football rugby
+- http://library.ewi.utwente.nl/ecadata/middleeast-20191117.txt[_middleeast_]:
+  Collection of tweets about the Middle East (about 4.9GB) collected on November 17th 2019. Keywords used for collection: iran iraq yemen saudi israel bahrain turkey egypt syria libya jordan kuwait qatar oman uae
 - http://library.ewi.utwente.nl/ecadata/worldcupfinal_2014.txt[_worldcupfinal_2014_]: Collection of worldcup soccer 2014 tweets collected during the final. This data set is very large (3.5GB): expect associated problems.
 - http://library.ewi.utwente.nl/ecadata/sr11.txt[_sr11_]: Serious Request 2011. Serious Request is a benefit event hosted the week before Christmas each year by Dutch radio station 3FM.
 - http://library.ewi.utwente.nl/ecadata/weer.txt[_weer_]: Dutch tweets about weather forecasts. The majority of the tweets record official forecasts and others represent discussions about the weather.
