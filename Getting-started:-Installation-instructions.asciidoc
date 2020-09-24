@@ -4,7 +4,7 @@ Below a few instructions for installing and starting ECA.
 
 If you are a GIT user, just "clone" this git repository in the usual way.
 
-If you are not a GIT user and do not want to become one, you can download the software by clicking on "Download ZIP" on the bottom right of the https://github.com/utwente-db/eca[Home screen]. Unpack the ZIP in some location of your own choice.
+If you are not a GIT user and do not want to become one, you can download the software by clicking on "Code" and then "Download ZIP" on the top right of the https://github.com/utwente-db/eca[Home screen]. Unpack the ZIP in some location of your own choice.
 
 = How to start
 
@@ -16,7 +16,7 @@ Open a console window:
 
 = Test to ensure that everything works properly
 
-To test to ensure that everything is working properly, first execute this command:
+To test to ensure that everything is working properly, first execute this command (if it complains about Python version, replace `python` by `python3`):
 
 ----
 python neca.py -s template.py
