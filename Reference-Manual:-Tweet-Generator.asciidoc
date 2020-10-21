@@ -23,6 +23,7 @@ The ECA system can stream tweet collections from files or URLs. We provide
 a number of tweet collections (from 2010/2011 unless indicated otherwise):
 
 - http://library.ewi.utwente.nl/ecadata/batatweets.txt[_bata2013_] and http://library.ewi.utwente.nl/ecadata/bata_2014.txt[_bata2014_]: The "batavierenrace" is an annual estafette run between Nijmegen and Enschede in The Netherlands. The tweet collection holds the tweets collected from the 2013 and the 2014 editions, respectively.
+- http://library.ewi.utwente.nl/ecadata/covid19.txt[_covid19_]: Collection of tweets about the Covid pandemic (about 4.7G) collected between 19 Feb 2020 until 22 Jun 2020. Keywords used for the collection: coronavirus, corona, #coronavragen, COVID, NCOV. Source: https://pointer.kro-ncrv.nl/datasets/tweets-over-covid-19
 - http://library.ewi.utwente.nl/ecadata/sports-20191117.txt[_sports_]: Collection of tweets about sports (about 2.7GB) collected on November 17th 2019. Keywords used for collection: baseball basketball volleyball tennis cricket soccer football rugby
 - http://library.ewi.utwente.nl/ecadata/middleeast-20191117.txt[_middleeast_]: Collection of tweets about the Middle East (about 4.9GB) collected on November 17th 2019. Keywords used for collection: iran iraq yemen saudi israel bahrain turkey egypt syria libya jordan kuwait qatar oman uae
 - http://library.ewi.utwente.nl/ecadata/worldcupfinal_2014.txt[_worldcupfinal_2014_]: Collection of worldcup soccer 2014 tweets collected during the final. This data set is very large (3.5GB): expect associated problems.
