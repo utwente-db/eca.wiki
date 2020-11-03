@@ -30,4 +30,4 @@ a number of tweet collections (from 2010/2011 unless indicated otherwise):
 - http://library.ewi.utwente.nl/ecadata/sr11.txt[_sr11_]: Serious Request 2011. Serious Request is a benefit event hosted the week before Christmas each year by Dutch radio station 3FM.
 - http://library.ewi.utwente.nl/ecadata/weer.txt[_weer_]: Dutch tweets about weather forecasts. The majority of the tweets record official forecasts and others represent discussions about the weather.
 - http://library.ewi.utwente.nl/ecadata/p2000.txt[_p2000_]: Dutch tweets representing Alarms from the police, as reported by the P2000 system.
-- http://library.ewi.utwente.nl/ecadata/xfactor.txt[_xfactor_]: X Factor is a British television music competition to find new singing talent, contested by aspiring singers drawn from public auditions.
+- http://library.ewi.utwente.nl/ecadata/xfactor.txt[_xfactor_]: X Factor is a British television music competition to find new singing talent, contested by aspiring singers drawn from public auditions. Note that in this tweet collection, there are no verified tweets, no retweets, and retweet_count is 0 for every tweet.
